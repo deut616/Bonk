@@ -1,4 +1,4 @@
-Bonk 🏃
+Bonk 
 
 A personal energy and glucose tracking app built for distance runners — designed to help prevent the dreaded "bonk" (hitting the wall) by monitoring fueling patterns before and during long runs.
 
@@ -35,27 +35,3 @@ Clone the repo
    git clone https://github.com/[deut616]/bonk.git
 
 
-Start the Java backend
-Start the React frontend
-
-
-   cd frontend
-   npm install
-   npm start
-
-
-Open http://localhost:3000
-
-
-Roadmap
-
-
- REST API integration
- Deployment (cloud hosting)
- Nutrition database connection
- Race-day fueling planner
-
-
-Background
-
-Built by a distance runner and a para athlete training for the Chicago Marathon. Inspired by real fueling failures at mile 20.
